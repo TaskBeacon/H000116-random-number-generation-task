@@ -1,0 +1,16 @@
+../H000091-verbal-fluency/tests/verbal-fluency.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000100-misinformation-effect-task/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000101-mirror-tracing/src/run_trial.ts(57,11): error TS2339: Property 'capturePointerTrace' does not exist on type 'StimUnit'.
+../H000101-mirror-tracing/tests/mirror-tracing.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000103-binocular-rivalry/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000104-word-superiority-effect-task/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000105-visuomotor-rotation-adaptation/src/run_trial.ts(43,9): error TS2339: Property 'capturePointerReach' does not exist on type 'StimUnit'.
+../H000105-visuomotor-rotation-adaptation/tests/visuomotor-rotation.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000105-visuomotor-rotation-adaptation/tests/visuomotor-rotation.test.ts(77,30): error TS2339: Property 'pointer_reach_cfg' does not exist on type 'CompiledStage'.
+../H000106-false-belief-task/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000108-muller-lyer-illusion-task/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000111-rlwm-set-size-learning-task/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000115-moral-strategy-outcome-learning-task/tests/utils.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000120-graph-teaching-bayesian-pedagogy/tests/graph-teaching.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000122-public-goods-game-with-punishment/tests/public-goods-game.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+../H000123-adaptive-mentalization-game/tests/adaptive-mentalization.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.

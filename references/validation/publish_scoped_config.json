@@ -1,0 +1,6 @@
+{
+  "extends":"../psyflow-web-rng116-publish/tsconfig.json",
+  "compilerOptions":{"baseUrl":"../psyflow-web-rng116-publish","paths":{"psyflow-web":["./src/index.ts"],"psyflow-web/*":["./src/*"]},"typeRoots":["../psyflow-web-rng116-publish/node_modules/@types"]},
+  "include":["../H000116-random-number-generation-task/main.ts","../H000116-random-number-generation-task/src/**/*.ts","../psyflow-web-rng116-publish/src/index.ts"],
+  "exclude":[]
+}

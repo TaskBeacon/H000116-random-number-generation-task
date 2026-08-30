@@ -1,0 +1,2 @@
+# Synthetic browser validation evidence
+All output is synthetic agent UI input, not participant data. Full210beat production run with explicit missing beats and extra ignored keys. Native JSON/CSV/raw files downloaded from actual completion UI. validate_browser.py recomputes every score using canonical Python. Max measured software cadence error0.019s; cumulative drift0.381s over100beats, exported transparently. Physical display onsets not calibrated.

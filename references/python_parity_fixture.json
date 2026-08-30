@@ -1,0 +1,4349 @@
+{
+  "plans": [
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 1,
+      "is_practice": true,
+      "cue_id": "filled",
+      "nominal_onset_s": 0.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 2,
+      "is_practice": true,
+      "cue_id": "hollow",
+      "nominal_onset_s": 1.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 3,
+      "is_practice": true,
+      "cue_id": "filled",
+      "nominal_onset_s": 2.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 4,
+      "is_practice": true,
+      "cue_id": "hollow",
+      "nominal_onset_s": 3.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 5,
+      "is_practice": true,
+      "cue_id": "filled",
+      "nominal_onset_s": 4.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 6,
+      "is_practice": true,
+      "cue_id": "hollow",
+      "nominal_onset_s": 5.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 7,
+      "is_practice": true,
+      "cue_id": "filled",
+      "nominal_onset_s": 6.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 8,
+      "is_practice": true,
+      "cue_id": "hollow",
+      "nominal_onset_s": 7.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 9,
+      "is_practice": true,
+      "cue_id": "filled",
+      "nominal_onset_s": 8.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 10,
+      "is_practice": true,
+      "cue_id": "hollow",
+      "nominal_onset_s": 9.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 1,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 0.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 2,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 1.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 3,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 2.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 4,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 3.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 5,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 4.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 6,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 5.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 7,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 6.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 8,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 7.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 9,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 8.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 10,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 9.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 11,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 10.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 12,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 11.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 13,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 12.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 14,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 13.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 15,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 14.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 16,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 15.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 17,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 16.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 18,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 17.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 19,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 18.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 20,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 19.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 21,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 20.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 22,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 21.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 23,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 22.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 24,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 23.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 25,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 24.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 26,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 25.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 27,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 26.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 28,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 27.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 29,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 28.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 30,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 29.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 31,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 30.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 32,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 31.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 33,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 32.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 34,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 33.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 35,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 34.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 36,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 35.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 37,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 36.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 38,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 37.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 39,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 38.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 40,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 39.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 41,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 40.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 42,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 41.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 43,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 42.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 44,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 43.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 45,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 44.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 46,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 45.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 47,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 46.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 48,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 47.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 49,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 48.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 50,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 49.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 51,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 50.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 52,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 51.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 53,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 52.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 54,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 53.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 55,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 54.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 56,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 55.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 57,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 56.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 58,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 57.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 59,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 58.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 60,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 59.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 61,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 60.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 62,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 61.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 63,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 62.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 64,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 63.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 65,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 64.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 66,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 65.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 67,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 66.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 68,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 67.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 69,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 68.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 70,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 69.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 71,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 70.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 72,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 71.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 73,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 72.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 74,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 73.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 75,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 74.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 76,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 75.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 77,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 76.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 78,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 77.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 79,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 78.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 80,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 79.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 81,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 80.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 82,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 81.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 83,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 82.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 84,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 83.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 85,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 84.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 86,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 85.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 87,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 86.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 88,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 87.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 89,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 88.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 90,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 89.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 91,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 90.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 92,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 91.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 93,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 92.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 94,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 93.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 95,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 94.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 96,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 95.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 97,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 96.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 98,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 97.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 99,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 98.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 100,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 99.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 1,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 0.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 2,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 1.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 3,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 2.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 4,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 3.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 5,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 4.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 6,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 5.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 7,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 6.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 8,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 7.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 9,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 8.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 10,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 9.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 11,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 10.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 12,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 11.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 13,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 12.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 14,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 13.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 15,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 14.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 16,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 15.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 17,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 16.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 18,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 17.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 19,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 18.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 20,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 19.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 21,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 20.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 22,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 21.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 23,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 22.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 24,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 23.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 25,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 24.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 26,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 25.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 27,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 26.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 28,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 27.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 29,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 28.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 30,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 29.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 31,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 30.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 32,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 31.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 33,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 32.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 34,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 33.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 35,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 34.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 36,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 35.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 37,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 36.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 38,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 37.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 39,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 38.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 40,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 39.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 41,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 40.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 42,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 41.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 43,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 42.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 44,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 43.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 45,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 44.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 46,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 45.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 47,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 46.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 48,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 47.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 49,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 48.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 50,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 49.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 51,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 50.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 52,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 51.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 53,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 52.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 54,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 53.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 55,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 54.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 56,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 55.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 57,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 56.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 58,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 57.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 59,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 58.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 60,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 59.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 61,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 60.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 62,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 61.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 63,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 62.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 64,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 63.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 65,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 64.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 66,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 65.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 67,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 66.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 68,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 67.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 69,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 68.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 70,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 69.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 71,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 70.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 72,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 71.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 73,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 72.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 74,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 73.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 75,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 74.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 76,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 75.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 77,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 76.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 78,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 77.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 79,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 78.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 80,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 79.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 81,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 80.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 82,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 81.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 83,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 82.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 84,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 83.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 85,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 84.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 86,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 85.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 87,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 86.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 88,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 87.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 89,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 88.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 90,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 89.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 91,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 90.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 92,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 91.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 93,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 92.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 94,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 93.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 95,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 94.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 96,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 95.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 97,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 96.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 98,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 97.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 99,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 98.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "condition_id": "paced_rng",
+      "beat_index": 100,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 99.0,
+      "beat_period_s": 1.0
+    }
+  ],
+  "sequences": [
+    [],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      5
+    ],
+    [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      1,
+      null,
+      2,
+      2,
+      null,
+      1
+    ],
+    [
+      2,
+      3,
+      7,
+      8,
+      8,
+      7,
+      2,
+      3,
+      2
+    ]
+  ],
+  "metrics": [
+    {
+      "scheduled_beats": 0,
+      "valid_responses": 0,
+      "missed_beats": 0,
+      "missed_proportion": null,
+      "digit_frequencies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entropy_bits": null,
+      "redundancy_pct": null,
+      "eligible_paced_pairs": 0,
+      "ascending_count": 0,
+      "descending_count": 0,
+      "immediate_repeat_count": 0,
+      "ascending_proportion": null,
+      "descending_proportion": null,
+      "counting_proportion": null,
+      "immediate_repeat_proportion": null,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [],
+      "repetition_gap_valid_responses": [],
+      "repetition_gap_beats_histogram": {},
+      "repetition_gap_valid_histogram": {},
+      "mean_repetition_gap_beats": null,
+      "mean_repetition_gap_valid": null
+    },
+    {
+      "scheduled_beats": 4,
+      "valid_responses": 0,
+      "missed_beats": 4,
+      "missed_proportion": 1.0,
+      "digit_frequencies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entropy_bits": null,
+      "redundancy_pct": null,
+      "eligible_paced_pairs": 0,
+      "ascending_count": 0,
+      "descending_count": 0,
+      "immediate_repeat_count": 0,
+      "ascending_proportion": null,
+      "descending_proportion": null,
+      "counting_proportion": null,
+      "immediate_repeat_proportion": null,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [],
+      "repetition_gap_valid_responses": [],
+      "repetition_gap_beats_histogram": {},
+      "repetition_gap_valid_histogram": {},
+      "mean_repetition_gap_beats": null,
+      "mean_repetition_gap_valid": null
+    },
+    {
+      "scheduled_beats": 1,
+      "valid_responses": 1,
+      "missed_beats": 0,
+      "missed_proportion": 0.0,
+      "digit_frequencies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entropy_bits": -0.0,
+      "redundancy_pct": 100.0,
+      "eligible_paced_pairs": 0,
+      "ascending_count": 0,
+      "descending_count": 0,
+      "immediate_repeat_count": 0,
+      "ascending_proportion": null,
+      "descending_proportion": null,
+      "counting_proportion": null,
+      "immediate_repeat_proportion": null,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [],
+      "repetition_gap_valid_responses": [],
+      "repetition_gap_beats_histogram": {},
+      "repetition_gap_valid_histogram": {},
+      "mean_repetition_gap_beats": null,
+      "mean_repetition_gap_valid": null
+    },
+    {
+      "scheduled_beats": 10,
+      "valid_responses": 10,
+      "missed_beats": 0,
+      "missed_proportion": 0.0,
+      "digit_frequencies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entropy_bits": -0.0,
+      "redundancy_pct": 100.0,
+      "eligible_paced_pairs": 9,
+      "ascending_count": 0,
+      "descending_count": 0,
+      "immediate_repeat_count": 9,
+      "ascending_proportion": 0.0,
+      "descending_proportion": 0.0,
+      "counting_proportion": 0.0,
+      "immediate_repeat_proportion": 1.0,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 9,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "repetition_gap_valid_responses": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "repetition_gap_beats_histogram": {
+        "1": 9
+      },
+      "repetition_gap_valid_histogram": {
+        "1": 9
+      },
+      "mean_repetition_gap_beats": 1.0,
+      "mean_repetition_gap_valid": 1.0
+    },
+    {
+      "scheduled_beats": 10,
+      "valid_responses": 10,
+      "missed_beats": 0,
+      "missed_proportion": 0.0,
+      "digit_frequencies": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "entropy_bits": 3.321928094887362,
+      "redundancy_pct": 0.0,
+      "eligible_paced_pairs": 9,
+      "ascending_count": 9,
+      "descending_count": 0,
+      "immediate_repeat_count": 0,
+      "ascending_proportion": 1.0,
+      "descending_proportion": 0.0,
+      "counting_proportion": 1.0,
+      "immediate_repeat_proportion": 0.0,
+      "transition_counts": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 9,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [],
+      "repetition_gap_valid_responses": [],
+      "repetition_gap_beats_histogram": {},
+      "repetition_gap_valid_histogram": {},
+      "mean_repetition_gap_beats": null,
+      "mean_repetition_gap_valid": null
+    },
+    {
+      "scheduled_beats": 2,
+      "valid_responses": 2,
+      "missed_beats": 0,
+      "missed_proportion": 0.0,
+      "digit_frequencies": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "entropy_bits": 1.0,
+      "redundancy_pct": 69.89700043360187,
+      "eligible_paced_pairs": 1,
+      "ascending_count": 0,
+      "descending_count": 0,
+      "immediate_repeat_count": 0,
+      "ascending_proportion": 0.0,
+      "descending_proportion": 0.0,
+      "counting_proportion": 0.0,
+      "immediate_repeat_proportion": 0.0,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 1,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [],
+      "repetition_gap_valid_responses": [],
+      "repetition_gap_beats_histogram": {},
+      "repetition_gap_valid_histogram": {},
+      "mean_repetition_gap_beats": null,
+      "mean_repetition_gap_valid": null
+    },
+    {
+      "scheduled_beats": 6,
+      "valid_responses": 4,
+      "missed_beats": 2,
+      "missed_proportion": 0.3333333333333333,
+      "digit_frequencies": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entropy_bits": 1.0,
+      "redundancy_pct": 69.89700043360187,
+      "eligible_paced_pairs": 1,
+      "ascending_count": 0,
+      "descending_count": 0,
+      "immediate_repeat_count": 1,
+      "ascending_proportion": 0.0,
+      "descending_proportion": 0.0,
+      "counting_proportion": 0.0,
+      "immediate_repeat_proportion": 1.0,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 0,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 0,
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [
+        1,
+        5
+      ],
+      "repetition_gap_valid_responses": [
+        1,
+        3
+      ],
+      "repetition_gap_beats_histogram": {
+        "1": 1,
+        "5": 1
+      },
+      "repetition_gap_valid_histogram": {
+        "1": 1,
+        "3": 1
+      },
+      "mean_repetition_gap_beats": 3.0,
+      "mean_repetition_gap_valid": 2.0
+    },
+    {
+      "scheduled_beats": 9,
+      "valid_responses": 9,
+      "missed_beats": 0,
+      "missed_proportion": 0.0,
+      "digit_frequencies": [
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "entropy_bits": 1.974937501201927,
+      "redundancy_pct": 40.548457257655,
+      "eligible_paced_pairs": 8,
+      "ascending_count": 3,
+      "descending_count": 2,
+      "immediate_repeat_count": 1,
+      "ascending_proportion": 0.375,
+      "descending_proportion": 0.25,
+      "counting_proportion": 0.625,
+      "immediate_repeat_proportion": 0.125,
+      "transition_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "transition_probabilities": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.0
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "first_order_difference_counts": {
+        "-9": 0,
+        "-8": 0,
+        "-7": 0,
+        "-6": 0,
+        "-5": 1,
+        "-4": 0,
+        "-3": 0,
+        "-2": 0,
+        "-1": 2,
+        "0": 1,
+        "1": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "repetition_gap_beats": [
+        1,
+        3,
+        6,
+        6,
+        2
+      ],
+      "repetition_gap_valid_responses": [
+        1,
+        3,
+        6,
+        6,
+        2
+      ],
+      "repetition_gap_beats_histogram": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "6": 2
+      },
+      "repetition_gap_valid_histogram": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "6": 2
+      },
+      "mean_repetition_gap_beats": 3.6,
+      "mean_repetition_gap_valid": 3.6
+    }
+  ],
+  "record_sequence": [
+    1,
+    null,
+    2,
+    2,
+    null,
+    1
+  ],
+  "record_rows": [
+    {
+      "digit": 1,
+      "missed_beat": false,
+      "outcome": "generated",
+      "previous_beat_digit": null,
+      "eligible_paced_pair": false,
+      "ascending_pair": false,
+      "descending_pair": false,
+      "immediate_repeat": false,
+      "repetition_gap_beats": null,
+      "repetition_gap_valid_responses": null,
+      "actual_onset_relative_s": 0,
+      "actual_interbeat_interval_s": null,
+      "scheduled_onset_runtime_s": 0,
+      "onset_drift_s": 0,
+      "cadence_error_s": null,
+      "runtime_window_s": 1,
+      "condition_id": "paced_rng",
+      "beat_index": 1,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 0.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "digit": null,
+      "missed_beat": true,
+      "outcome": "missed_beat",
+      "previous_beat_digit": 1,
+      "eligible_paced_pair": false,
+      "ascending_pair": false,
+      "descending_pair": false,
+      "immediate_repeat": false,
+      "repetition_gap_beats": null,
+      "repetition_gap_valid_responses": null,
+      "actual_onset_relative_s": 1,
+      "actual_interbeat_interval_s": 1,
+      "scheduled_onset_runtime_s": 1,
+      "onset_drift_s": 0,
+      "cadence_error_s": 0,
+      "runtime_window_s": 1,
+      "condition_id": "paced_rng",
+      "beat_index": 2,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 1.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "digit": 2,
+      "missed_beat": false,
+      "outcome": "generated",
+      "previous_beat_digit": null,
+      "eligible_paced_pair": false,
+      "ascending_pair": false,
+      "descending_pair": false,
+      "immediate_repeat": false,
+      "repetition_gap_beats": null,
+      "repetition_gap_valid_responses": null,
+      "actual_onset_relative_s": 2,
+      "actual_interbeat_interval_s": 1,
+      "scheduled_onset_runtime_s": 2,
+      "onset_drift_s": 0,
+      "cadence_error_s": 0,
+      "runtime_window_s": 1,
+      "condition_id": "paced_rng",
+      "beat_index": 3,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 2.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "digit": 2,
+      "missed_beat": false,
+      "outcome": "generated",
+      "previous_beat_digit": 2,
+      "eligible_paced_pair": true,
+      "ascending_pair": false,
+      "descending_pair": false,
+      "immediate_repeat": true,
+      "repetition_gap_beats": 1,
+      "repetition_gap_valid_responses": 1,
+      "actual_onset_relative_s": 3,
+      "actual_interbeat_interval_s": 1,
+      "scheduled_onset_runtime_s": 3,
+      "onset_drift_s": 0,
+      "cadence_error_s": 0,
+      "runtime_window_s": 1,
+      "condition_id": "paced_rng",
+      "beat_index": 4,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 3.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "digit": null,
+      "missed_beat": true,
+      "outcome": "missed_beat",
+      "previous_beat_digit": 2,
+      "eligible_paced_pair": false,
+      "ascending_pair": false,
+      "descending_pair": false,
+      "immediate_repeat": false,
+      "repetition_gap_beats": null,
+      "repetition_gap_valid_responses": null,
+      "actual_onset_relative_s": 4,
+      "actual_interbeat_interval_s": 1,
+      "scheduled_onset_runtime_s": 4,
+      "onset_drift_s": 0,
+      "cadence_error_s": 0,
+      "runtime_window_s": 1,
+      "condition_id": "paced_rng",
+      "beat_index": 5,
+      "is_practice": false,
+      "cue_id": "filled",
+      "nominal_onset_s": 4.0,
+      "beat_period_s": 1.0
+    },
+    {
+      "digit": 1,
+      "missed_beat": false,
+      "outcome": "generated",
+      "previous_beat_digit": null,
+      "eligible_paced_pair": false,
+      "ascending_pair": false,
+      "descending_pair": false,
+      "immediate_repeat": false,
+      "repetition_gap_beats": 5,
+      "repetition_gap_valid_responses": 3,
+      "actual_onset_relative_s": 5,
+      "actual_interbeat_interval_s": 1,
+      "scheduled_onset_runtime_s": 5,
+      "onset_drift_s": 0,
+      "cadence_error_s": 0,
+      "runtime_window_s": 1,
+      "condition_id": "paced_rng",
+      "beat_index": 6,
+      "is_practice": false,
+      "cue_id": "hollow",
+      "nominal_onset_s": 5.0,
+      "beat_period_s": 1.0
+    }
+  ]
+}

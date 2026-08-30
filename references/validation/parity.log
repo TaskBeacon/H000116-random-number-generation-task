@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "plans": 210,
+  "metric_cases": 8,
+  "record_cases": 6,
+  "reset": true,
+  "config_equal": true,
+  "fixed_response_window": true
+}

@@ -1,0 +1,42 @@
+task_id: T000116
+generated_at: '2026-08-30T17:33:08Z'
+selection_policy: provided_source_plus_manually_verified_support
+citation_threshold: 100
+papers:
+- id: B1966
+  title: The Capacity for Generating Information by Randomization
+  authors: []
+  year: 1966
+  journal: Quarterly Journal of Experimental Psychology
+  doi_or_url: https://journals.sagepub.com/doi/10.1080/14640746608400019
+  citation_count: 0
+  is_high_impact: false
+  open_access: false
+  used_for:
+  - primary_protocol_source
+  - task_workflow
+  - stimulus_specification
+  - timing_parameters
+  parameter_bindings: {}
+  notes: User primary; publisher abstract verified, full-text methods not retrieved.
+    Citation count unverified (0 sentinel), citation threshold not applied to provided
+    source. Original adaptation explicitly documented.
+- id: TN1998
+  title: 'Analyzing human random generation behavior: A review of methods used and
+    a computer program for describing performance'
+  authors:
+  - John N. Towse
+  - Derek Neil
+  year: 1998
+  journal: Behavior Research Methods, Instruments, & Computers
+  doi_or_url: https://doi.org/10.3758/BF03209475
+  citation_count: 0
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - multidimensional_scoring
+  - repetition_distances
+  - redundancy
+  parameter_bindings: {}
+  notes: Publisher PDF read pp583-586; citation count unverified. Author RGCalc page
+    confirms correction to Evans formula; no Evans score implemented.

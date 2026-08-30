@@ -1,0 +1,6 @@
+{
+  "extends":"../../psyflow-web/tsconfig.json",
+  "compilerOptions":{"typeRoots":["../../psyflow-web/node_modules/@types"]},
+  "include":["../main.ts","../src/**/*.ts","../../psyflow-web/src/index.ts"],
+  "exclude":[]
+}

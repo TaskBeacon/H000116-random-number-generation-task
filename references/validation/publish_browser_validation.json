@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "runtime_base": "origin/main ba381a3 plus isolated wrap fix",
+  "complete_practice_beats": 10,
+  "digits": [
+    null,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    null,
+    9,
+    0
+  ],
+  "first_key_and_omission": true,
+  "canonical_parity": true,
+  "raw_rows": 13,
+  "operator_stop_after_completed_practice": true,
+  "full_task_completion": false,
+  "note": "Additional actual-publish-runtime canary; preceding full210beat run retained separately. No shorten-timing or protocol changes."
+}

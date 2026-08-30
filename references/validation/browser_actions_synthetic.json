@@ -1,0 +1,995 @@
+{
+  "kind": "synthetic UI actions; not participant data",
+  "block1ObservationCount": 91,
+  "observations": [
+    {
+      "observed": 1788112144007,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112145070,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112146004,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112147015,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112148101,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112149095,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112150112,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "observed": 1788112151005,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112152134,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112153009,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112154110,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112155063,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112156035,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112157121,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "observed": 1788112158134,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112159142,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112160077,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112161143,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112162139,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112163096,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112164045,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "observed": 1788112165061,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112166052,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112167159,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112168124,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112169110,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112170083,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112171183,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "observed": 1788112172161,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112173110,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112174083,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112175120,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112176188,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112177114,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112178094,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "observed": 1788112179088,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112180200,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112181157,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112182102,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112183183,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112184130,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112185154,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "observed": 1788112186150,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112187237,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112188159,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112195750,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112196263,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112197198,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112198267,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "observed": 1788112199246,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112200193,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112201187,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112202257,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112203203,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112204282,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112205277,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "observed": 1788112206262,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112207226,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112208308,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112209276,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112210246,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112211211,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112212324,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "observed": 1788112213245,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112214238,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112215329,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112216316,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112217255,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112218246,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112219339,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "observed": 1788112220332,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112221294,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112222249,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112223329,
+      "cue": "hollow",
+      "digit": 4
+    },
+    {
+      "observed": 1788112224299,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112225274,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112226333,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "observed": 1788112227331,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112228278,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112229384,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112230344,
+      "cue": "filled",
+      "digit": 1
+    },
+    {
+      "observed": 1788112231314,
+      "cue": "hollow",
+      "digit": 2
+    },
+    {
+      "observed": 1788112232378,
+      "cue": "filled",
+      "digit": 3
+    },
+    {
+      "observed": 1788112233338,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "observed": 1788112234360,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "observed": 1788112235316,
+      "cue": "hollow",
+      "digit": 6
+    },
+    {
+      "observed": 1788112236304,
+      "cue": "filled",
+      "digit": 7
+    },
+    {
+      "observed": 1788112237337,
+      "cue": "hollow",
+      "digit": 8
+    },
+    {
+      "observed": 1788112238302,
+      "cue": "filled",
+      "digit": 9
+    },
+    {
+      "observed": 1788112239364,
+      "cue": "hollow",
+      "digit": 0
+    },
+    {
+      "observed": 1788112240337,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112264646,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112265654,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112266721,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112267699,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112268646,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112269705,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112270667,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112271666,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112272650,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112273749,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112274715,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112275665,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112276758,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112277758,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112278761,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112279701,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112280774,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112281751,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112282721,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112283730,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112284738,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112285771,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112286754,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112287720,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112288805,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112289765,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112290736,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112291729,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112292752,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112293736,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112294819,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112295772,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112296821,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112297779,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112298816,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112299799,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112300766,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112301838,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112302787,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112303851,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112304814,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112305851,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112306906,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112307887,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112308883,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112315861,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112316818,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112317878,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112318847,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112319867,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112320961,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112321871,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112322955,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112323901,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112324956,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112325896,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112326943,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112327910,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112328862,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112329981,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112330927,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112331907,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112332979,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112333997,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112334910,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112335988,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112336957,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112337929,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112338921,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112340013,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112340997,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112341947,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112342940,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112344003,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112344950,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112346024,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112346973,
+      "cue": "filled",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112347976,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112348955,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112350056,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112351048,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112352023,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112352988,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112353981,
+      "cue": "hollow",
+      "digit": null
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112355017,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112356075,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112357033,
+      "cue": "filled",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112357986,
+      "cue": "hollow",
+      "digit": 5
+    },
+    {
+      "block": "main_2",
+      "observed": 1788112359073,
+      "cue": "filled",
+      "digit": 5
+    }
+  ]
+}

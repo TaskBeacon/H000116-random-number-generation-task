@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "synthetic_data": true,
+  "reduced_rows": 210,
+  "raw_rows": 215,
+  "block_reset": true,
+  "per_beat_canonical_parity": true,
+  "block_summary_canonical_parity": true,
+  "first_key_retained": true,
+  "full_response_windows": true,
+  "missed_beats": 55,
+  "max_interval_s": 1.0189998149871826,
+  "max_abs_drift_s": 0.3810000419616699,
+  "max_abs_cadence_error_s": 0.018999814987182617,
+  "clock_warnings": 0,
+  "note": "Sequential browser windows accumulate scheduling overhead. Drift is explicitly exported; not calibrated physical timing."
+}

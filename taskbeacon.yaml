@@ -1,0 +1,24 @@
+id: H000116
+slug: random-number-generation-task
+title: Random Number Generation Task
+acquisition: behavior
+variant: html
+license: MIT
+language: Chinese
+canonical: false
+cognitive_domain:
+- executive-function
+- working-memory
+maturity: smoke_tested
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: web
+  entrypoint: main.ts
+evidence:
+- https://doi.org/10.1080/14640746608400019
+- https://doi.org/10.3758/BF03209475
+maintainer:
+- TaskBeacon

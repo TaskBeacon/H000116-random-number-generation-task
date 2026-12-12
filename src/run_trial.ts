@@ -15,9 +15,11 @@ export function run_trial(trial:TrialBuilder,plan:BeatPlan,
     timeout_trigger:trigger.missed_beat}).to_dict();
   trial.finalize((snapshot,_runtime,helpers)=>{
     const stage=snapshot.units.generation,response=stage.response as string|null;
-    const data=record.record(response===null?null:Number(response),Number(stage.onset_time_global),plan,plan.beat_period_s);
+    const onset=stage.onset_time_monotonic_s;
+    if(typeof onset!=='number'||!Number.isFinite(onset))throw new Error('Missing monotonic beat onset');
+    const data=record.record(response===null?null:Number(response),onset,plan,plan.beat_period_s);
     Object.entries(data).forEach(([k,v])=>helpers.setTrialState(k,v));
-    helpers.setTrialState('timing_clock','epoch_seconds_millisecond_resolution');
+    helpers.setTrialState('timing_clock','performance_monotonic');
     helpers.setTrialState('browser_clock_or_cadence_warning',data.actual_interbeat_interval_s!==null &&
       (data.actual_interbeat_interval_s<=0 || Math.abs(data.cadence_error_s!)>0.1));
     if(lastBeat) helpers.setTrialState('block_summary',JSON.stringify({block_id:trial.block_id,

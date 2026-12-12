@@ -1,7 +1,7 @@
 import {StimBank,SubInfo,TaskSettings,TrialBuilder,mountTaskApp,next_trial_id,
   parsePsyflowConfig,reset_trial_counter,set_trial_context,type CompiledTrial} from 'psyflow-web';
 import {run_trial} from './src/run_trial';
-import {buildBeats,SequenceRecord} from './src/utils';
+import {buildBeats,SequenceRecord,protocol} from './src/utils';
 type Settings=TaskSettings & Record<string,unknown>;
 
 export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[] {
@@ -15,7 +15,7 @@ export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[]
     unit.waitAndContinue({keys:[String(settings.continue_key)]});trials.push(trial.build());
   };
   wait('instruction','instruction');
-  const counts=[Number(settings.practice_beats),...Array(Number(settings.main_blocks)).fill(Number(settings.main_beats))];
+  const {counts,...identity}=protocol(settings);
   counts.forEach((n,blockIndex)=>{
     const practice=blockIndex===0,blockId=practice?'practice':`main_${blockIndex}`;
     wait(`${blockId}_start`,practice?'practice_start':'block_start',
@@ -24,6 +24,8 @@ export function buildTrials(settings:Settings,stimBank:StimBank):CompiledTrial[]
     for(const plan of buildBeats(n,practice,Number(settings.beat_period))) {
       const trial=new TrialBuilder({trial_id:next_trial_id(),block_id:blockId,trial_index:plan.beat_index-1,condition:plan.condition_id});
       trial.setTrialState('block_idx',blockIndex);
+      Object.entries(identity).forEach(([key,value])=>trial.setTrialState(key,value));
+      trial.setTrialState('schedule_seed',Number(settings.overall_seed)+blockIndex);
       run_trial(trial,plan,{settings,stimBank,record,lastBeat:plan.beat_index===n});trials.push(trial.build());
     }
   });

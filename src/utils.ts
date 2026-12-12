@@ -1,3 +1,18 @@
+export function protocol(source:Record<string,unknown>) {
+  if (source.total_blocks!==3 || source.total_trials!==210 || source.practice_beats!==10 ||
+      source.main_blocks!==2 || source.main_beats!==100 || source.beat_period!==1 ||
+      source.overall_seed!==116031 || source.continue_key!=='space' ||
+      JSON.stringify(source.conditions)!=='["paced_rng"]' ||
+      JSON.stringify(source.key_list)!==JSON.stringify(Array.from('0123456789'))) {
+    throw new Error('Unexpected beat counts, pacing or keys');
+  }
+  const demo=source.preview_mode==='demo';
+  const subject=String(source.subject_id);
+  if(!/^[1-9][0-9]{2}$/.test(subject) || Number(subject)<101) throw new Error('Invalid subject ID');
+  return {subject_id:subject, run_mode:demo?'demo':'human',synthetic_fixture:demo,
+    counts:demo?[4,6,6]:[10,100,100]};
+}
+
 export interface BeatPlan {
   condition_id:string;beat_index:number;is_practice:boolean;cue_id:string;
   nominal_onset_s:number;beat_period_s:number;

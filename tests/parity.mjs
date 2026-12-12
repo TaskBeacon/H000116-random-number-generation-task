@@ -1,7 +1,8 @@
 import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const runtime=path.resolve(root,'../psyflow-web'),require=createRequire(path.join(runtime,'package.json'));
+const runtime=['psyflow-web-ui-release','psyflow-web'].map(name=>path.resolve(root,'..',name)).find(p=>fs.existsSync(path.join(p,'node_modules/typescript')));
+const require=createRequire(path.join(runtime??root,'package.json'));
 const ts=require('typescript'),yaml=require('yaml');
 const source=fs.readFileSync(path.join(root,'src/utils.ts'),'utf8');
 const code=ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText;

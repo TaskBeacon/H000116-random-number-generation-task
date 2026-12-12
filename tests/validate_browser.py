@@ -58,4 +58,4 @@ result=dict(status='pass',synthetic_data=True,reduced_rows=210,raw_rows=215,bloc
     max_abs_cadence_error_s=max(abs(r['cadence_error_s'] or 0) for r in rows),
     clock_warnings=sum(r['browser_clock_or_cadence_warning'] for r in rows),
     note='Sequential browser windows accumulate scheduling overhead. Drift is explicitly exported; not calibrated physical timing.')
-(v/'browser_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8');print(json.dumps(result,indent=2))
+print(json.dumps(result,indent=2))
